@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veenly — Creative Technology Company | Websites • SaaS • AI Solutions</title>
+    <meta name="description" content="Veenly is a creative technology company crafting modern websites, SaaS products, AI solutions, and high-converting digital experiences.">
+    <meta name="keywords" content="Veenly, Creative Technology, Custom Websites, Web Development, SaaS, AI Solutions, Modern UI/UX, Portfolio Websites">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Veenly — Creative Technology Company">
+    <meta property="og:description" content="We Build Digital Experiences That Feel Alive. Modern Websites, SaaS Products, AI Solutions & Digital Experiences.">
+    <meta property="og:image" content="./logo1.jpeg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="./logo1.jpeg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="logo-wrapper">
+                <img src="./logo1.jpeg" alt="Veenly Logo" class="preloader-logo">
+                <div class="logo-glow"></div>
+            </div>
+            <h2 class="preloader-title">VEENLY</h2>
+            <p class="preloader-sub">Crafting Digital Magic...</p>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Canvas & Ambient Blobs -->
+    <canvas id="particleCanvas"></canvas>
+    <div class="ambient-blob blob-1"></div>
+    <div class="ambient-blob blob-2"></div>
+    <div class="ambient-blob blob-3"></div>
+
+    <!-- Navigation Bar (Simple & Professional Top Bar) -->
+    <header class="navbar-wrapper">
+        <nav class="navbar">
+            <a href="#hero" class="brand-logo">
+                <img src="./logo1.jpeg" alt="Veenly" class="nav-logo-img">
+                <span class="brand-name">VEENLY<span class="dot">.</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#custom-order" class="nav-link">Custom Order</a></li>
+                <li><a href="#projects" class="nav-link">Work</a></li>
+                <li><a href="#playground" class="nav-link">Playground</a></li>
+                <li><a href="#process" class="nav-link">Process</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="sound-toggle-btn" id="soundToggle" title="Toggle UI Sound Effects">
+                    <i class="fa-solid fa-volume-high sound-icon"></i>
+                </button>
+                <a href="#custom-order" class="btn btn-primary nav-cta">
+                    <span>Order Website</span>
+                    <i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="mobile-drawer-header">
+            <div class="brand-logo">
+                <img src="./logo1.jpeg" alt="Veenly" class="nav-logo-img">
+                <span class="brand-name">VEENLY</span>
+            </div>
+            <button class="mobile-drawer-close" id="mobileDrawerClose">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#about" class="mobile-nav-link"><i class="fa-solid fa-circle-info"></i> About Veenly</a></li>
+            <li><a href="#services" class="mobile-nav-link"><i class="fa-solid fa-cubes"></i> Our Services</a></li>
+            <li><a href="#custom-order" class="mobile-nav-link"><i class="fa-solid fa-wand-magic-sparkles"></i> Order Custom Site</a></li>
+            <li><a href="#projects" class="mobile-nav-link"><i class="fa-solid fa-layer-group"></i> Real Portfolio Work</a></li>
+            <li><a href="#playground" class="mobile-nav-link"><i class="fa-solid fa-gamepad"></i> Veenly Playground</a></li>
+            <li><a href="#process" class="mobile-nav-link"><i class="fa-solid fa-timeline"></i> Process Timeline</a></li>
+            <li><a href="#testimonials" class="mobile-nav-link"><i class="fa-solid fa-quote-left"></i> Client Reviews</a></li>
+            <li><a href="#contact" class="mobile-nav-link"><i class="fa-solid fa-paper-plane"></i> Contact Us</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+            <a href="#custom-order" class="btn btn-primary btn-block mobile-drawer-cta">
+                <i class="fa-solid fa-bolt"></i> Order Custom Website
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <h1 class="hero-title fade-in-up">
+                    We Build Digital Experiences That <span class="gradient-text glitch-effect" data-text="Feel Alive">Feel Alive</span>
+                </h1>
+
+                <p class="hero-subheadline fade-in-up delay-1">
+                    Modern Websites, SaaS Products, AI-Powered Solutions & Creative Brand Experiences crafted with extreme precision, clean code, and high-converting design.
+                </p>
+
+                <div class="hero-cta-group fade-in-up delay-2">
+                    <a href="#projects" class="btn btn-primary pulse-glow">
+                        <i class="fa-solid fa-compass"></i>
+                        <span>Explore Our Work</span>
+                    </a>
+                    <a href="#custom-order" class="btn btn-secondary glass-btn">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>Order a Custom Website</span>
+                    </a>
+                </div>
+
+                <!-- Floating 3D/Glass Hero Cards -->
+                <div class="hero-floating-cards fade-in-up delay-3">
+                    <div class="floating-card hero-card-1 glass-card tilt-element">
+                        <div class="card-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+                        <div class="card-info">
+                            <span class="card-num" data-count="99.9">0%</span>
+                            <span class="card-label">Speed & Performance</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-card hero-card-2 glass-card tilt-element">
+                        <div class="card-icon"><i class="fa-solid fa-award"></i></div>
+                        <div class="card-info">
+                            <span class="card-num" data-count="100">0+</span>
+                            <span class="card-label">World-Class Polish</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-card hero-card-3 glass-card tilt-element">
+                        <div class="card-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <div class="card-info">
+                            <span class="card-tag">MOBILE FIRST</span>
+                            <span class="card-label">Fluid Responsive UX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-tag">THE VEENLY IDENTITY</span>
+                    <h2 class="section-title">Who We Are</h2>
+                </div>
+
+                <div class="about-card-wrapper fade-in-up delay-1">
+                    <div class="glass-card about-card glowing-border">
+                        <div class="about-logo-badge">
+                            <img src="./logo1.jpeg" alt="Veenly Icon" class="about-logo-img">
+                        </div>
+                        <div class="about-content">
+                            <p class="about-highlight-text">
+                                <strong>Veenly is a creative technology company</strong> that crafts modern websites, SaaS platforms, AI-powered solutions, and high-converting digital experiences. We combine creativity, strategy, and clean code to build products that are visually stunning, mobile-first, and designed for real business growth.
+                            </p>
+                            
+                            <div class="about-pillars">
+                                <div class="pillar">
+                                    <div class="pillar-icon"><i class="fa-solid fa-wand-magic"></i></div>
+                                    <h3>Aesthetics</h3>
+                                    <p>Pixel-perfect visual direction inspired by Apple, Linear, and Awwwards leaders.</p>
+                                </div>
+                                <div class="pillar">
+                                    <div class="pillar-icon"><i class="fa-solid fa-code"></i></div>
+                                    <h3>Engineering</h3>
+                                    <p>Ultra-fast lightweight architectures optimized for search engines, speed, and scale.</p>
+                                </div>
+                                <div class="pillar">
+                                    <div class="pillar-icon"><i class="fa-solid fa-chart-line"></i></div>
+                                    <h3>Growth</h3>
+                                    <p>Digital products engineered to convert visitors into loyal customers and brand advocates.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="services-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-tag">WHAT WE DO</span>
+                    <h2 class="section-title">Capabilities & Solutions</h2>
+                    <p class="section-subtitle">From custom client websites to AI engines and SaaS infrastructure.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card glass-card tilt-element fade-in-up">
+                        <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="service-title">Custom Website Development</h3>
+                        <p class="service-desc">Tailor-made web experiences built ground-up with cutting edge design, smooth motion, and responsive layouts.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Bespoke</span>
+                            <a href="#custom-order" class="service-link" onclick="selectOrderCategory('Custom Creative Idea')">Order <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card glass-card tilt-element fade-in-up delay-1">
+                        <div class="service-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+                        <h3 class="service-title">Portfolio Websites</h3>
+                        <p class="service-desc">Immersive portfolio showcases for creators, instructors, artists, designers, and executives demanding a standout presence.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">High Impact</span>
+                            <a href="#custom-order" class="service-link" onclick="selectOrderCategory('Portfolio Website')">Order <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card glass-card tilt-element fade-in-up delay-2">
+                        <div class="service-icon"><i class="fa-solid fa-building-user"></i></div>
+                        <h3 class="service-title">Business Websites</h3>
+                        <p class="service-desc">Trustworthy, high-converting digital portals for clinics, studios, restaurants, law practices, and corporate brands.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Conversion Focused</span>
+                            <a href="#custom-order" class="service-link" onclick="selectOrderCategory('Business Website')">Order <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card glass-card tilt-element fade-in-up">
+                        <div class="service-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                        <h3 class="service-title">SaaS Development</h3>
+                        <p class="service-desc">Scalable software-as-a-service web applications with responsive dashboards, user authentication, and API integrations.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Scalable Tech</span>
+                            <a href="#custom-order" class="service-link" onclick="selectOrderCategory('Startup Landing Page')">Order <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card glass-card tilt-element fade-in-up delay-1">
+                        <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3 class="service-title">AI & Automation Solutions</h3>
+                        <p class="service-desc">Intelligent chatbot integration, workflow automation, LLM utilities, and custom smart business tools.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Next-Gen AI</span>
+                            <a href="#custom-order" class="service-link" onclick="selectOrderCategory('Custom Creative Idea')">Order <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card glass-card tilt-element fade-in-up delay-2">
+                        <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                        <h3 class="service-title">UI/UX Design</h3>
+                        <p class="service-desc">Figma-to-code design systems, interactive prototypes, dark/light modes, and micro-interaction engineering.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Apple & Linear Vibe</span>
+                            <a href="#custom-order" class="service-link" onclick="selectOrderCategory('Personal Brand Website')">Order <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 7 -->
+                    <div class="service-card glass-card tilt-element fade-in-up">
+                        <div class="service-icon"><i class="fa-solid fa-rocket"></i></div>
+                        <h3 class="service-title">Landing Pages</h3>
+                        <p class="service-desc">Laser-focused product launches and event ask-outs engineered for instant action, sales, and lead generation.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">High Velocity</span>
+                            <a href="#custom-order" class="service-link" onclick="selectOrderCategory('Startup Landing Page')">Order <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 8 -->
+                    <div class="service-card glass-card tilt-element fade-in-up delay-1">
+                        <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+                        <h3 class="service-title">Brand Identity Design</h3>
+                        <p class="service-desc">Logos, visual branding guidelines, typography hierarchy, custom icons, and digital style guides.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Brand Craft</span>
+                            <a href="#custom-order" class="service-link" onclick="selectOrderCategory('Personal Brand Website')">Order <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Service 9 -->
+                    <div class="service-card glass-card tilt-element fade-in-up delay-2">
+                        <div class="service-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                        <h3 class="service-title">Performance Optimization</h3>
+                        <p class="service-desc">Lightweight code refactoring, 100/100 Google Lighthouse scores, SEO setup, and instant global CDN deployment.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Sub-Second Load</span>
+                            <a href="#custom-order" class="service-link" onclick="selectOrderCategory('Business Website')">Order <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CUSTOM WEBSITE ORDERING SECTION (IMPORTANT) -->
+        <section id="custom-order" class="custom-order-section section-padding glowing-section">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <div class="order-hero-badge">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> PREMIER CUSTOM SERVICE
+                    </div>
+                    <h2 class="section-title title-large">Order a Custom Website</h2>
+                    <p class="custom-order-lead">
+                        Need something unique? <strong>Veenly creates custom websites for businesses, personal brands, birthdays, surprise gifts, date ask-outs, wedding invitations, events, cafes, studios, clinics, portfolios, startups, and many more creative ideas.</strong> If you can imagine it, we can design and develop it.
+                    </p>
+                </div>
+
+                <!-- Interactive Category Selector Grid -->
+                <div class="category-selector-wrapper fade-in-up delay-1">
+                    <h3 class="selector-heading"><i class="fa-solid fa-hand-pointer"></i> Select Your Project Type To Explore Features:</h3>
+                    
+                    <div class="category-pills-grid" id="categoryPills">
+                        <button class="category-pill active" data-category="Business Website">
+                            <i class="fa-solid fa-building"></i> Business Website
+                        </button>
+                        <button class="category-pill" data-category="Portfolio Website">
+                            <i class="fa-solid fa-briefcase"></i> Portfolio Website
+                        </button>
+                        <button class="category-pill" data-category="Birthday Surprise Website">
+                            <i class="fa-solid fa-cake-candles"></i> Birthday Surprise Website
+                        </button>
+                        <button class="category-pill" data-category="Date Ask-Out Website">
+                            <i class="fa-solid fa-heart"></i> Date Ask-Out Website
+                        </button>
+                        <button class="category-pill" data-category="Wedding Invitation Website">
+                            <i class="fa-solid fa-ring"></i> Wedding Invitation Website
+                        </button>
+                        <button class="category-pill" data-category="Event Website">
+                            <i class="fa-solid fa-calendar-star"></i> Event Website
+                        </button>
+                        <button class="category-pill" data-category="Cafe / Restaurant Website">
+                            <i class="fa-solid fa-utensils"></i> Cafe / Restaurant Website
+                        </button>
+                        <button class="category-pill" data-category="Clinic / Healthcare Website">
+                            <i class="fa-solid fa-user-doctor"></i> Clinic / Healthcare Website
+                        </button>
+                        <button class="category-pill" data-category="Startup Landing Page">
+                            <i class="fa-solid fa-rocket"></i> Startup Landing Page
+                        </button>
+                        <button class="category-pill" data-category="Personal Brand Website">
+                            <i class="fa-solid fa-star"></i> Personal Brand Website
+                        </button>
+                        <button class="category-pill" data-category="Custom Creative Idea">
+                            <i class="fa-solid fa-lightbulb"></i> Custom Creative Idea
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dynamic Estimate Preview Card -->
+                <div class="estimate-preview-card glass-card glowing-border fade-in-up delay-2" id="estimateCard">
+                    <div class="estimate-header">
+                        <div class="selected-cat-title" id="selectedCatTitle">Business Website</div>
+                        <div class="est-badge" id="estTimeline"><i class="fa-solid fa-clock"></i> 3 - 5 Days Delivery</div>
+                    </div>
+                    <div class="estimate-body">
+                        <div class="est-column">
+                            <h4>Included Features</h4>
+                            <ul class="est-feature-list" id="estFeatures">
+                                <li><i class="fa-solid fa-check-circle"></i> Mobile-first responsive layout</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Service showcase & lead booking</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Google Maps & contact integrations</li>
+                                <li><i class="fa-solid fa-check-circle"></i> SEO optimization & lightning fast speed</li>
+                            </ul>
+                        </div>
+                        <div class="est-column est-cta-box">
+                            <p class="est-note">Ready to bring this vision to life?</p>
+                            <a href="#contact" class="btn btn-primary btn-block pulse-glow" id="startCustomBtn" onclick="applySelectedCategoryToForm()">
+                                <span>Start Your Custom Website</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FEATURED PROJECTS (REAL VEENLY WORK) -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-tag">PROVEN REAL WORK</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Real client websites developed and deployed by Veenly.</p>
+                </div>
+
+                <!-- Project Filters -->
+                <div class="project-filters fade-in-up delay-1" id="projectFilters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="Beauty">Beauty</button>
+                    <button class="filter-btn" data-filter="Creative">Creative</button>
+                    <button class="filter-btn" data-filter="Fashion">Fashion</button>
+                    <button class="filter-btn" data-filter="Healthcare">Healthcare</button>
+                    <button class="filter-btn" data-filter="Wellness">Wellness</button>
+                    <button class="filter-btn" data-filter="Business">Business</button>
+                </div>
+
+                <!-- Projects Showcase Grid -->
+                <div class="projects-container" id="projectsContainer">
+                    
+                    <!-- Project 1: Aura Cosmetics -->
+                    <article class="project-card glass-card tilt-element fade-in-up" data-category="Beauty">
+                        <div class="project-preview-wrapper">
+                            <iframe src="https://aura-cosmetics-phi.vercel.app/" title="Aura Cosmetics Preview" loading="lazy" class="project-iframe-thumb"></iframe>
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="btn btn-sm btn-primary live-preview-modal-btn" data-url="https://aura-cosmetics-phi.vercel.app/" data-title="Aura Cosmetics">
+                                        <i class="fa-solid fa-eye"></i> Live Interactive Preview
+                                    </button>
+                                    <a href="https://aura-cosmetics-phi.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Site
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-badge-pill">Beauty</div>
+                        </div>
+
+                        <div class="project-content">
+                            <h3 class="project-title">Aura Cosmetics</h3>
+                            <p class="project-desc">Elegant cosmetics and beauty brand website with a luxurious shopping experience and modern purple aesthetics.</p>
+                            <div class="project-tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Vercel</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://aura-cosmetics-phi.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-live-btn">
+                                    <span>aura-cosmetics-phi.vercel.app</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Ink and Imagination -->
+                    <article class="project-card glass-card tilt-element fade-in-up delay-1" data-category="Creative">
+                        <div class="project-preview-wrapper">
+                            <iframe src="https://ink-imagination.netlify.app/" title="Ink and Imagination Preview" loading="lazy" class="project-iframe-thumb"></iframe>
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="btn btn-sm btn-primary live-preview-modal-btn" data-url="https://ink-imagination.netlify.app/" data-title="Ink and Imagination">
+                                        <i class="fa-solid fa-eye"></i> Live Interactive Preview
+                                    </button>
+                                    <a href="https://ink-imagination.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Site
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-badge-pill">Creative</div>
+                        </div>
+
+                        <div class="project-content">
+                            <h3 class="project-title">Ink and Imagination</h3>
+                            <p class="project-desc">Creative portfolio website for artists and designers featuring immersive visuals and smooth interactions.</p>
+                            <div class="project-tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Netlify</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://ink-imagination.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-live-btn">
+                                    <span>ink-imagination.netlify.app</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Closet4Breakfast -->
+                    <article class="project-card glass-card tilt-element fade-in-up delay-2" data-category="Fashion">
+                        <div class="project-preview-wrapper">
+                            <iframe src="https://closet4breakfast.netlify.app/" title="Closet4Breakfast Preview" loading="lazy" class="project-iframe-thumb"></iframe>
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="btn btn-sm btn-primary live-preview-modal-btn" data-url="https://closet4breakfast.netlify.app/" data-title="Closet4Breakfast">
+                                        <i class="fa-solid fa-eye"></i> Live Interactive Preview
+                                    </button>
+                                    <a href="https://closet4breakfast.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Site
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-badge-pill">Fashion</div>
+                        </div>
+
+                        <div class="project-content">
+                            <h3 class="project-title">Closet4Breakfast</h3>
+                            <p class="project-desc">Trendy thrift-fashion landing page designed with a youthful aesthetic and modern product showcase layout.</p>
+                            <div class="project-tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Netlify</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://closet4breakfast.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-live-btn">
+                                    <span>closet4breakfast.netlify.app</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Dr. Shinde Clinic -->
+                    <article class="project-card glass-card tilt-element fade-in-up" data-category="Healthcare">
+                        <div class="project-preview-wrapper">
+                            <iframe src="https://drnehashinde.netlify.app/" title="Dr. Shinde Clinic Preview" loading="lazy" class="project-iframe-thumb"></iframe>
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="btn btn-sm btn-primary live-preview-modal-btn" data-url="https://drnehashinde.netlify.app/" data-title="Dr. Shinde Clinic">
+                                        <i class="fa-solid fa-eye"></i> Live Interactive Preview
+                                    </button>
+                                    <a href="https://drnehashinde.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Site
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-badge-pill">Healthcare</div>
+                        </div>
+
+                        <div class="project-content">
+                            <h3 class="project-title">Dr. Shinde Clinic</h3>
+                            <p class="project-desc">Professional healthcare and clinic website focused on trust, accessibility, and appointment-friendly navigation.</p>
+                            <div class="project-tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Netlify</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://drnehashinde.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-live-btn">
+                                    <span>drnehashinde.netlify.app</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Saloni Yoga Instructor -->
+                    <article class="project-card glass-card tilt-element fade-in-up delay-1" data-category="Wellness">
+                        <div class="project-preview-wrapper">
+                            <iframe src="https://salonirohilla.netlify.app/" title="Saloni Yoga Instructor Preview" loading="lazy" class="project-iframe-thumb"></iframe>
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="btn btn-sm btn-primary live-preview-modal-btn" data-url="https://salonirohilla.netlify.app/" data-title="Saloni Yoga Instructor">
+                                        <i class="fa-solid fa-eye"></i> Live Interactive Preview
+                                    </button>
+                                    <a href="https://salonirohilla.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Site
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-badge-pill">Wellness</div>
+                        </div>
+
+                        <div class="project-content">
+                            <h3 class="project-title">Saloni Yoga Instructor</h3>
+                            <p class="project-desc">Calm and elegant yoga instructor website with wellness-focused design and mobile-friendly booking sections.</p>
+                            <div class="project-tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Netlify</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://salonirohilla.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-live-btn">
+                                    <span>salonirohilla.netlify.app</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 6: Icon Axis -->
+                    <article class="project-card glass-card tilt-element fade-in-up delay-2" data-category="Business">
+                        <div class="project-preview-wrapper">
+                            <iframe src="https://iconaxis.netlify.app/" title="Icon Axis Preview" loading="lazy" class="project-iframe-thumb"></iframe>
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="btn btn-sm btn-primary live-preview-modal-btn" data-url="https://iconaxis.netlify.app/" data-title="Icon Axis">
+                                        <i class="fa-solid fa-eye"></i> Live Interactive Preview
+                                    </button>
+                                    <a href="https://iconaxis.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Site
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-badge-pill">Business</div>
+                        </div>
+
+                        <div class="project-content">
+                            <h3 class="project-title">Icon Axis</h3>
+                            <p class="project-desc">Modern developer and business-focused website built for digital services, branding, and professional online presence.</p>
+                            <div class="project-tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Netlify</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://iconaxis.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-live-btn">
+                                    <span>iconaxis.netlify.app</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- INTERACTIVE PLAYGROUND (VEENLY PLAYGROUND) -->
+        <section id="playground" class="playground-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-tag"><i class="fa-solid fa-flask"></i> INNOVATION LAB</span>
+                    <h2 class="section-title">Veenly Playground</h2>
+                    <p class="section-subtitle">Experience interactive UI experiments, micro-animations, and live frontend craft.</p>
+                </div>
+
+                <div class="playground-grid">
+                    
+                    <!-- Experiment 1: Cursor Reactive Canvas -->
+                    <div class="playground-card glass-card fade-in-up">
+                        <div class="pg-card-header">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <h3>Reactive Motion Field</h3>
+                            <span class="pg-badge">Interactive</span>
+                        </div>
+                        <p class="pg-desc">Move your cursor or swipe touch to create interactive purple particle waves.</p>
+                        <div class="pg-interactive-area" id="pgCanvasArea">
+                            <canvas id="pgParticleCanvas"></canvas>
+                            <div class="pg-canvas-hint">Move cursor or tap inside</div>
+                        </div>
+                    </div>
+
+                    <!-- Experiment 2: Live Glass Customizer Widget -->
+                    <div class="playground-card glass-card fade-in-up delay-1">
+                        <div class="pg-card-header">
+                            <i class="fa-solid fa-sliders"></i>
+                            <h3>Live Glassmorphism Customizer</h3>
+                            <span class="pg-badge">Realtime UI</span>
+                        </div>
+                        <p class="pg-desc">Tweak glow strength, blur intensity, and theme accents live.</p>
+                        <div class="pg-controls-wrapper">
+                            <div class="pg-preview-box" id="pgGlassPreview">
+                                <div class="pg-preview-content">
+                                    <img src="./logo1.jpeg" alt="Logo" class="pg-mini-logo">
+                                    <span>Veenly Dynamic Glass</span>
+                                </div>
+                            </div>
+                            <div class="pg-sliders">
+                                <label>Glow Color Accent:
+                                    <input type="color" id="pgColorPicker" value="#A855F7">
+                                </label>
+                                <label>Glass Blur (<span id="blurVal">16px</span>):
+                                    <input type="range" id="pgBlurRange" min="4" max="30" value="16">
+                                </label>
+                                <label>Border Glow Radius (<span id="glowVal">20px</span>):
+                                    <input type="range" id="pgGlowRange" min="0" max="40" value="20">
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experiment 3: Dynamic Micro Code Snippet Engine -->
+                    <div class="playground-card glass-card fade-in-up delay-2">
+                        <div class="pg-card-header">
+                            <i class="fa-solid fa-terminal"></i>
+                            <h3>Interactive Typewriter Sandbox</h3>
+                            <span class="pg-badge">Live Engine</span>
+                        </div>
+                        <p class="pg-desc">Click buttons to trigger Veenly's custom UI code snippets.</p>
+                        <div class="pg-code-sandbox">
+                            <div class="code-window-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="window-title">veenly_engine.js</span>
+                            </div>
+                            <pre class="code-output"><code id="codeSnippetDisplay">// Click a snippet button below to view design code</code></pre>
+                            <div class="pg-snippet-btn-group">
+                                <button class="btn btn-xs btn-secondary" onclick="triggerSnippet('glow')">Neon Glow</button>
+                                <button class="btn btn-xs btn-secondary" onclick="triggerSnippet('tilt')">3D Tilt</button>
+                                <button class="btn btn-xs btn-secondary" onclick="triggerSnippet('audio')">Web Audio</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PROCESS TIMELINE SECTION -->
+        <section id="process" class="process-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-tag">HOW WE BUILD</span>
+                    <h2 class="section-title">The Veenly Workflow</h2>
+                    <p class="section-subtitle">From initial discovery to high-impact launch and continuous growth.</p>
+                </div>
+
+                <div class="timeline-wrapper">
+                    <div class="timeline-line">
+                        <div class="timeline-progress" id="timelineProgress"></div>
+                    </div>
+
+                    <!-- Step 1 -->
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-badge">01</div>
+                        <div class="timeline-content glass-card">
+                            <h3>1. Discover</h3>
+                            <p>We analyze your business goals, target audience, brand aesthetic, and key deliverables.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="timeline-item fade-in-up delay-1">
+                        <div class="timeline-badge">02</div>
+                        <div class="timeline-content glass-card">
+                            <h3>2. Research</h3>
+                            <p>Deep competitor benchmarking, mobile UI patterns, UX mapping, and tech stack selection.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="timeline-item fade-in-up delay-2">
+                        <div class="timeline-badge">03</div>
+                        <div class="timeline-content glass-card">
+                            <h3>3. Design</h3>
+                            <p>Creating high-fidelity glassmorphism mockups, glowing color systems, and modern typography layouts.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-badge">04</div>
+                        <div class="timeline-content glass-card">
+                            <h3>4. Prototype</h3>
+                            <p>Interactive motion testing, micro-interactions, responsive breakpoints, and client review.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="timeline-item fade-in-up delay-1">
+                        <div class="timeline-badge">05</div>
+                        <div class="timeline-content glass-card">
+                            <h3>5. Develop</h3>
+                            <p>Clean semantic code, sub-second performance engineering, animations, and API integrations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 6 -->
+                    <div class="timeline-item fade-in-up delay-2">
+                        <div class="timeline-badge">06</div>
+                        <div class="timeline-content glass-card">
+                            <h3>6. Test</h3>
+                            <p>Cross-device mobile testing, 100/100 Lighthouse performance audits, SEO & accessibility verification.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 7 -->
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-badge">07</div>
+                        <div class="timeline-content glass-card">
+                            <h3>7. Launch</h3>
+                            <p>Seamless deployment to Vercel, Netlify, or Hostinger with custom domain & SSL setup.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 8 -->
+                    <div class="timeline-item fade-in-up delay-1">
+                        <div class="timeline-badge">08</div>
+                        <div class="timeline-content glass-card">
+                            <h3>8. Grow</h3>
+                            <p>Ongoing maintenance, analytics tracking, performance iterations, and feature upgrades.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TECH STACK SHOWCASE -->
+        <section id="tech-stack" class="tech-stack-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-tag">ENGINEERING ECOSYSTEM</span>
+                    <h2 class="section-title">Tech Stack & Infrastructure</h2>
+                    <p class="section-subtitle">Powered by modern, industry-standard technologies.</p>
+                </div>
+
+                <div class="tech-badges-grid fade-in-up delay-1">
+                    <div class="tech-badge floating-badge"><i class="fa-brands fa-html5"></i> HTML5</div>
+                    <div class="tech-badge floating-badge delay-1"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+                    <div class="tech-badge floating-badge delay-2"><i class="fa-brands fa-js"></i> JavaScript</div>
+                    <div class="tech-badge floating-badge delay-3"><i class="fa-brands fa-react"></i> React</div>
+                    <div class="tech-badge floating-badge delay-4"><i class="fa-solid fa-wind"></i> Tailwind CSS</div>
+                    <div class="tech-badge floating-badge"><i class="fa-brands fa-node-js"></i> Node.js</div>
+                    <div class="tech-badge floating-badge delay-1"><i class="fa-solid fa-bolt"></i> FastAPI</div>
+                    <div class="tech-badge floating-badge delay-2"><i class="fa-brands fa-python"></i> Python</div>
+                    <div class="tech-badge floating-badge delay-3"><i class="fa-solid fa-database"></i> MySQL</div>
+                    <div class="tech-badge floating-badge delay-4"><i class="fa-solid fa-fire"></i> Firebase</div>
+                    <div class="tech-badge floating-badge"><i class="fa-brands fa-git-alt"></i> Git & GitHub</div>
+                    <div class="tech-badge floating-badge delay-1"><i class="fa-solid fa-globe"></i> Netlify</div>
+                    <div class="tech-badge floating-badge delay-2"><i class="fa-solid fa-triangle-exclamation"></i> Vercel</div>
+                    <div class="tech-badge floating-badge delay-3"><i class="fa-solid fa-server"></i> Hostinger</div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- WHY CHOOSE VEENLY -->
+        <section id="why-us" class="why-us-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-tag">THE VEENLY EDGE</span>
+                    <h2 class="section-title">Why Choose Veenly</h2>
+                </div>
+
+                <div class="why-us-grid">
+                    <div class="why-card glass-card tilt-element fade-in-up">
+                        <div class="why-icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3>Crazy Creative</h3>
+                        <p>Designs that instantly stand out from generic templates. Vibrant color harmony, glassmorphism depth, and memorable brand identity.</p>
+                    </div>
+
+                    <div class="why-card glass-card tilt-element fade-in-up delay-1">
+                        <div class="why-icon-box"><i class="fa-solid fa-gauge-high"></i></div>
+                        <h3>Crazy Fast</h3>
+                        <p>Mobile-first experiences optimized for speed, rapid loading times, smooth 60fps animations, and maximum SEO visibility.</p>
+                    </div>
+
+                    <div class="why-card glass-card tilt-element fade-in-up delay-2">
+                        <div class="why-icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3>Crazy Reliable</h3>
+                        <p>Clean, scalable, maintainable code built for real businesses. On-time delivery with ongoing support and client trust.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TESTIMONIALS SECTION -->
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-tag">CLIENT VOICES</span>
+                    <h2 class="section-title">What Founders Say</h2>
+                    <p class="section-subtitle">Real feedback from clients who trusted Veenly with their brand presence.</p>
+                </div>
+            </div>
+
+            <!-- Desktop Infinite Marquee & Mobile Swipe Carousel -->
+            <div class="marquee-container fade-in-up delay-1">
+                <div class="marquee-track" id="testimonialTrack">
+                    
+                    <!-- Card 1 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="t-stars">★★★★★</div>
+                        <p class="t-quote">"Veenly built Aura Cosmetics into a stunning luxury experience. Our online sales jumped immediately after launch!"</p>
+                        <div class="t-author">
+                            <div class="t-avatar">AC</div>
+                            <div class="t-info">
+                                <h4>Aura Cosmetics</h4>
+                                <span>Beauty Brand Founder</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="t-stars">★★★★★</div>
+                        <p class="t-quote">"Patients constantly compliment our clinic website. Booking appointments online is now seamless and trustworthy."</p>
+                        <div class="t-author">
+                            <div class="t-avatar">DS</div>
+                            <div class="t-info">
+                                <h4>Dr. Neha Shinde</h4>
+                                <span>Clinic Director</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="t-stars">★★★★★</div>
+                        <p class="t-quote">"The mobile view for my yoga studio site is pure calm perfection. Veenly's design aesthetics are top tier."</p>
+                        <div class="t-author">
+                            <div class="t-avatar">SR</div>
+                            <div class="t-info">
+                                <h4>Saloni Rohilla</h4>
+                                <span>Yoga Instructor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="t-stars">★★★★★</div>
+                        <p class="t-quote">"Closet4Breakfast went viral thanks to Veenly's bold fashion layout. They understand Gen-Z aesthetics inside out."</p>
+                        <div class="t-author">
+                            <div class="t-avatar">C4</div>
+                            <div class="t-info">
+                                <h4>Closet4Breakfast</h4>
+                                <span>Fashion Startup Founder</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="t-stars">★★★★★</div>
+                        <p class="t-quote">"As an artist, my portfolio needed to feel alive. Ink & Imagination exceeded all my expectations!"</p>
+                        <div class="t-author">
+                            <div class="t-avatar">II</div>
+                            <div class="t-info">
+                                <h4>Ink & Imagination</h4>
+                                <span>Creative Director</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="testimonial-card glass-card">
+                        <div class="t-stars">★★★★★</div>
+                        <p class="t-quote">"Icon Axis looks like a Silicon Valley agency site. Professional, fast, and delivered ahead of deadline."</p>
+                        <div class="t-author">
+                            <div class="t-avatar">IA</div>
+                            <div class="t-info">
+                                <h4>Icon Axis</h4>
+                                <span>Business Founder</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section section-padding glowing-section">
+            <div class="container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> LET'S CREATE SOMETHING UNFORGETTABLE</span>
+                    <h2 class="section-title title-large">Start Your Project</h2>
+                    <p class="section-subtitle">Have a vision for a custom website, SaaS product, or AI solution? Tell us about it!</p>
+                </div>
+
+                <div class="contact-wrapper">
+                    
+                    <!-- Quick Contact Buttons Card -->
+                    <div class="contact-info-card glass-card glowing-border fade-in-up">
+                        <div class="info-logo-box">
+                            <img src="./logo1.jpeg" alt="Veenly Logo" class="info-logo">
+                            <h3>Veenly Studio</h3>
+                            <p>Creative Technology Company</p>
+                        </div>
+
+                        <div class="quick-contact-btns">
+                            <a href="https://wa.me/?text=Hi%20Veenly!%20I%20want%20to%20order%20a%20custom%20website." target="_blank" rel="noopener noreferrer" class="quick-btn whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                                <span>WhatsApp Us</span>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="quick-btn instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                                <span>Instagram DM</span>
+                            </a>
+                            <a href="mailto:contact@veenly.com" class="quick-btn email">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>Email Us</span>
+                            </a>
+                            <a href="#contact" class="quick-btn call" onclick="selectOrderCategory('Custom Creative Idea')">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                <span>Book a Call</span>
+                            </a>
+                        </div>
+
+                        <div class="contact-highlights">
+                            <div class="c-hl"><i class="fa-solid fa-shield-check"></i> 100% Satisfaction Guarantee</div>
+                            <div class="c-hl"><i class="fa-solid fa-bolt"></i> 24-Hour Proposal Response</div>
+                            <div class="c-hl"><i class="fa-solid fa-globe"></i> Global Client Base</div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-card glass-card glowing-border fade-in-up delay-1">
+                        <form id="veenlyContactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="formName">Your Name *</label>
+                                    <input type="text" id="formName" required placeholder="e.g. Alex Morgan">
+                                </div>
+                                <div class="form-group">
+                                    <label for="formEmail">Email Address *</label>
+                                    <input type="email" id="formEmail" required placeholder="alex@company.com">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="formCompany">Company / Brand Name</label>
+                                    <input type="text" id="formCompany" placeholder="e.g. Aura Beauty Studio">
+                                </div>
+                                <div class="form-group">
+                                    <label for="formProjectType">Project Category *</label>
+                                    <select id="formProjectType" required>
+                                        <option value="">-- Select Category --</option>
+                                        <option value="Business Website">Business Website</option>
+                                        <option value="Portfolio Website">Portfolio Website</option>
+                                        <option value="Birthday Surprise Website">Birthday Surprise Website</option>
+                                        <option value="Date Ask-Out Website">Date Ask-Out Website</option>
+                                        <option value="Wedding Invitation Website">Wedding Invitation Website</option>
+                                        <option value="Event Website">Event Website</option>
+                                        <option value="Cafe / Restaurant Website">Cafe / Restaurant Website</option>
+                                        <option value="Clinic / Healthcare Website">Clinic / Healthcare Website</option>
+                                        <option value="Startup Landing Page">Startup Landing Page</option>
+                                        <option value="Personal Brand Website">Personal Brand Website</option>
+                                        <option value="Custom Creative Idea">Custom Creative Idea</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formBudget">Budget Range</label>
+                                <select id="formBudget">
+                                    <option value="Starter ($300 - $800)">Starter ($300 - $800)</option>
+                                    <option value="Growth ($800 - $2,000)" selected>Growth ($800 - $2,000)</option>
+                                    <option value="Enterprise ($2,000+)">Enterprise ($2,000+)</option>
+                                    <option value="Flexible / Let's Discuss">Flexible / Let's Discuss</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formMessage">Project Vision & Details *</label>
+                                <textarea id="formMessage" rows="4" required placeholder="Tell us about your goals, reference websites, or special ideas..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block pulse-glow" id="formSubmitBtn">
+                                <span>Send Proposal Request</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- CLEAN & PROFESSIONAL FOOTER -->
+    <footer class="footer-wrapper">
+        <div class="container footer-container text-center">
+            <div class="footer-watermark">
+                <img src="./logo1.jpeg" alt="Veenly Watermark Logo" class="footer-logo">
+                <span class="watermark-title">VEENLY</span>
+            </div>
+            <p class="footer-copyright">© 2026 Veenly — Crafted with creativity, code & caffeine. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- LIVE INTERACTIVE PREVIEW MODAL -->
+    <div class="modal-overlay" id="livePreviewModal">
+        <div class="modal-container glass-card">
+            <div class="modal-header">
+                <div class="modal-title-group">
+                    <span class="modal-dot"></span>
+                    <h3 id="modalProjectTitle">Project Preview</h3>
+                </div>
+                <div class="modal-controls">
+                    <div class="device-switcher">
+                        <button class="device-btn active" data-device="desktop" title="Desktop View"><i class="fa-solid fa-desktop"></i></button>
+                        <button class="device-btn" data-device="mobile" title="Mobile View"><i class="fa-solid fa-mobile-screen"></i></button>
+                    </div>
+                    <a id="modalExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-xs btn-secondary" title="Open in New Tab">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Live
+                    </a>
+                    <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Preview">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="modal-body device-viewport desktop" id="modalViewport">
+                <iframe id="modalIframe" src="about:blank" title="Live Website Preview"></iframe>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- FORM SUBMISSION SUCCESS CELEBRATION MODAL -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-container glass-card success-modal-card text-center">
+            <div class="success-icon-wrapper">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Proposal Request Sent!</h2>
+            <p>Thank you for reaching out to <strong>Veenly</strong>. Our creative technology team will review your project details and respond within 24 hours.</p>
+            <button class="btn btn-primary btn-block" onclick="closeSuccessModal()">Awesome!</button>
+        </div>
+    </div>
+
+
+    <!-- JS Files -->
+    <script src="app.js"></script>
+</body>
+</html>
